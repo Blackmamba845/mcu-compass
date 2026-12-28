@@ -1,0 +1,451 @@
+character_id,character_name,alias,actor_id,movie_id,role_type
+C001,Tony Stark,Iron Man,A001,M01,Lead
+C002,Pepper Potts,,A002,M01,Supporting
+C003,James Rhodes,War Machine,A003,M01,Supporting
+C004,Obadiah Stane,Iron Monger,A004,M01,Supporting
+C005,Happy Hogan,,A005,M01,Supporting
+C006,Phil Coulson,Agent Coulson,A006,M01,Supporting
+C007,Nick Fury,Director of S.H.I.E.L.D.,A007,M01,Cameo
+C008,J.A.R.V.I.S.,AI Assistant,A008,M01,Voice
+C009,Bruce Banner,Hulk,A009,M02,Lead
+C010,Betty Ross,,A010,M02,Supporting
+C011,Emil Blonsky,Abomination,A011,M02,Supporting
+C012,Thaddeus Ross,General Ross,A012,M02,Supporting
+C013,Samuel Sterns,The Leader,A013,M02,Supporting
+C001,Tony Stark,Iron Man,A001,M02,Cameo
+C001,Tony Stark,Iron Man,A001,M03,Lead
+C002,Pepper Potts,,A002,M03,Supporting
+C003,James Rhodes,War Machine,A014,M03,Supporting
+C014,Natasha Romanoff,Black Widow,A015,M03,Supporting
+C015,Ivan Vanko,Whiplash,A016,M03,Supporting
+C016,Justin Hammer,,A017,M03,Supporting
+C005,Happy Hogan,,A005,M03,Supporting
+C006,Phil Coulson,Agent Coulson,A006,M03,Supporting
+C007,Nick Fury,Director of S.H.I.E.L.D.,A007,M03,Supporting
+C017,Howard Stark,,A018,M03,Supporting
+C008,J.A.R.V.I.S.,AI Assistant,A008,M03,Voice
+C018,Thor,God of Thunder,A019,M04,Lead
+C019,Jane Foster,,A020,M04,Supporting
+C020,Loki,God of Mischief,A021,M04,Supporting
+C021,Odin,,A022,M04,Supporting
+C022,Erik Selvig,,A023,M04,Supporting
+C023,Darcy Lewis,,A024,M04,Supporting
+C024,Heimdall,,A025,M04,Supporting
+C006,Phil Coulson,Agent Coulson,A006,M04,Supporting
+C025,Clint Barton,Hawkeye,A026,M04,Cameo
+C007,Nick Fury,Director of S.H.I.E.L.D.,A007,M04,Cameo
+C026,Steve Rogers,Captain America,A027,M05,Lead
+C027,Peggy Carter,,A028,M05,Supporting
+C028,Bucky Barnes,Winter Soldier,A029,M05,Supporting
+C029,Chester Phillips,Colonel Phillips,A030,M05,Supporting
+C030,Johann Schmidt,Red Skull,A031,M05,Supporting
+C017,Howard Stark,,A032,M05,Supporting
+C031,Arnim Zola,,A033,M05,Supporting
+C007,Nick Fury,Director of S.H.I.E.L.D.,A007,M05,Cameo
+C001,Tony Stark,Iron Man,A001,M06,Lead
+C026,Steve Rogers,Captain America,A027,M06,Lead
+C009,Bruce Banner,Hulk,A034,M06,Lead
+C018,Thor,God of Thunder,A019,M06,Lead
+C014,Natasha Romanoff,Black Widow,A015,M06,Lead
+C025,Clint Barton,Hawkeye,A026,M06,Lead
+C020,Loki,God of Mischief,A021,M06,Supporting
+C007,Nick Fury,Director of S.H.I.E.L.D.,A007,M06,Supporting
+C006,Phil Coulson,Agent Coulson,A006,M06,Supporting
+C032,Maria Hill,Agent Hill,A035,M06,Supporting
+C022,Erik Selvig,,A023,M06,Supporting
+C002,Pepper Potts,,A002,M06,Supporting
+C008,J.A.R.V.I.S.,AI Assistant,A008,M06,Voice
+C001,Tony Stark,Iron Man,A001,M07,Lead
+C002,Pepper Potts,,A002,M07,Supporting
+C003,James Rhodes,War Machine,A014,M07,Supporting
+C033,Aldrich Killian,,A036,M07,Supporting
+C034,Maya Hansen,,A037,M07,Supporting
+C035,Trevor Slattery,Mandarin,A038,M07,Supporting
+C005,Happy Hogan,,A005,M07,Supporting
+C008,J.A.R.V.I.S.,AI Assistant,A008,M07,Voice
+C018,Thor,God of Thunder,A019,M08,Lead
+C019,Jane Foster,,A020,M08,Supporting
+C020,Loki,God of Mischief,A021,M08,Supporting
+C021,Odin,,A022,M08,Supporting
+C036,Malekith,,A039,M08,Supporting
+C022,Erik Selvig,,A023,M08,Supporting
+C024,Heimdall,,A025,M08,Supporting
+C023,Darcy Lewis,,A024,M08,Supporting
+C037,Frigga,,A040,M08,Supporting
+C038,Taneleer Tivan,The Collector,A041,M08,Cameo
+C026,Steve Rogers,Captain America,A027,M09,Lead
+C014,Natasha Romanoff,Black Widow,A015,M09,Lead
+C028,Bucky Barnes,Winter Soldier,A029,M09,Supporting
+C039,Sam Wilson,Falcon,A042,M09,Supporting
+C007,Nick Fury,Director of S.H.I.E.L.D.,A007,M09,Supporting
+C032,Maria Hill,Agent Hill,A035,M09,Supporting
+C040,Alexander Pierce,,A043,M09,Supporting
+C041,Brock Rumlow,Crossbones,A044,M09,Supporting
+C042,Peter Quill,Star-Lord,A045,M10,Lead
+C043,Gamora,,A046,M10,Lead
+C044,Drax,Drax the Destroyer,A047,M10,Lead
+C045,Groot,,A048,M10,Voice
+C046,Rocket,Rocket Raccoon,A049,M10,Voice
+C047,Nebula,,A050,M10,Supporting
+C048,Yondu Udonta,Yondu,A051,M10,Supporting
+C049,Ronan,Ronan the Accuser,A052,M10,Supporting
+C038,Taneleer Tivan,The Collector,A041,M10,Supporting
+C050,Thanos,,A053,M10,Cameo
+C001,Tony Stark,Iron Man,A001,M11,Lead
+C026,Steve Rogers,Captain America,A027,M11,Lead
+C018,Thor,God of Thunder,A019,M11,Lead
+C009,Bruce Banner,Hulk,A034,M11,Lead
+C014,Natasha Romanoff,Black Widow,A015,M11,Lead
+C025,Clint Barton,Hawkeye,A026,M11,Lead
+C051,Wanda Maximoff,Scarlet Witch,A054,M11,Supporting
+C052,Pietro Maximoff,Quicksilver,A055,M11,Supporting
+C053,Vision,,A008,M11,Supporting
+C054,Ultron,,A056,M11,Voice
+C007,Nick Fury,Director of S.H.I.E.L.D.,A007,M11,Supporting
+C003,James Rhodes,War Machine,A014,M11,Supporting
+C039,Sam Wilson,Falcon,A042,M11,Supporting
+C055,Scott Lang,Ant-Man,A057,M12,Lead
+C056,Hope van Dyne,Wasp,A058,M12,Supporting
+C057,Hank Pym,,A059,M12,Supporting
+C058,Darren Cross,Yellowjacket,A060,M12,Supporting
+C059,Luis,,A061,M12,Supporting
+C039,Sam Wilson,Falcon,A042,M12,Cameo
+C026,Steve Rogers,Captain America,A027,M13,Lead
+C001,Tony Stark,Iron Man,A001,M13,Lead
+C014,Natasha Romanoff,Black Widow,A015,M13,Supporting
+C028,Bucky Barnes,Winter Soldier,A029,M13,Supporting
+C039,Sam Wilson,Falcon,A042,M13,Supporting
+C003,James Rhodes,War Machine,A014,M13,Supporting
+C025,Clint Barton,Hawkeye,A026,M13,Supporting
+C060,T'Challa,Black Panther,A062,M13,Supporting
+C053,Vision,,A008,M13,Supporting
+C051,Wanda Maximoff,Scarlet Witch,A054,M13,Supporting
+C055,Scott Lang,Ant-Man,A057,M13,Supporting
+C061,Peter Parker,Spider-Man,A063,M13,Supporting
+C062,Helmut Zemo,Baron Zemo,A064,M13,Supporting
+C063,Stephen Strange,Doctor Strange,A065,M14,Lead
+C064,Karl Mordo,Mordo,A066,M14,Supporting
+C065,Christine Palmer,,A067,M14,Supporting
+C066,Wong,,A068,M14,Supporting
+C067,Kaecilius,,A069,M14,Supporting
+C068,Ancient One,,A070,M14,Supporting
+C042,Peter Quill,Star-Lord,A045,M15,Lead
+C043,Gamora,,A046,M15,Lead
+C044,Drax,Drax the Destroyer,A047,M15,Lead
+C045,Groot,,A048,M15,Voice
+C046,Rocket,Rocket Raccoon,A049,M15,Voice
+C048,Yondu Udonta,Yondu,A051,M15,Supporting
+C047,Nebula,,A050,M15,Supporting
+C069,Mantis,,A071,M15,Supporting
+C070,Ego,,A072,M15,Supporting
+C061,Peter Parker,Spider-Man,A063,M16,Lead
+C071,Adrian Toomes,Vulture,A073,M16,Supporting
+C001,Tony Stark,Iron Man,A001,M16,Supporting
+C072,May Parker,Aunt May,A074,M16,Supporting
+C005,Happy Hogan,,A005,M16,Supporting
+C073,Ned Leeds,,A075,M16,Supporting
+C074,MJ,Michelle Jones-Watson,A076,M16,Supporting
+C018,Thor,God of Thunder,A019,M17,Lead
+C020,Loki,God of Mischief,A021,M17,Supporting
+C075,Hela,,A077,M17,Supporting
+C009,Bruce Banner,Hulk,A034,M17,Supporting
+C076,Valkyrie,,A078,M17,Supporting
+C024,Heimdall,,A025,M17,Supporting
+C077,Grandmaster,,A079,M17,Supporting
+C063,Stephen Strange,Doctor Strange,A065,M17,Cameo
+C060,T'Challa,Black Panther,A062,M18,Lead
+C078,Erik Killmonger,Killmonger,A080,M18,Supporting
+C079,Nakia,,A081,M18,Supporting
+C080,Okoye,,A082,M18,Supporting
+C081,Shuri,Black Panther,A083,M18,Supporting
+C082,M'Baku,,A084,M18,Supporting
+C083,Ramonda,Queen Ramonda,A085,M18,Supporting
+C084,Everett Ross,,A086,M18,Supporting
+C001,Tony Stark,Iron Man,A001,M19,Lead
+C018,Thor,God of Thunder,A019,M19,Lead
+C009,Bruce Banner,Hulk,A034,M19,Lead
+C026,Steve Rogers,Captain America,A027,M19,Lead
+C014,Natasha Romanoff,Black Widow,A015,M19,Lead
+C063,Stephen Strange,Doctor Strange,A065,M19,Lead
+C061,Peter Parker,Spider-Man,A063,M19,Supporting
+C060,T'Challa,Black Panther,A062,M19,Supporting
+C050,Thanos,,A053,M19,Lead
+C042,Peter Quill,Star-Lord,A045,M19,Supporting
+C043,Gamora,,A046,M19,Supporting
+C051,Wanda Maximoff,Scarlet Witch,A054,M19,Supporting
+C053,Vision,,A008,M19,Supporting
+C020,Loki,God of Mischief,A021,M19,Supporting
+C003,James Rhodes,War Machine,A014,M19,Supporting
+C039,Sam Wilson,Falcon,A042,M19,Supporting
+C028,Bucky Barnes,Winter Soldier,A029,M19,Supporting
+C081,Shuri,Black Panther,A083,M19,Supporting
+C066,Wong,,A068,M19,Supporting
+C044,Drax,Drax the Destroyer,A047,M19,Supporting
+C047,Nebula,,A050,M19,Supporting
+C069,Mantis,,A071,M19,Supporting
+C046,Rocket,Rocket Raccoon,A049,M19,Voice
+C045,Groot,,A048,M19,Voice
+C007,Nick Fury,Director of S.H.I.E.L.D.,A007,M19,Cameo
+C055,Scott Lang,Ant-Man,A057,M20,Lead
+C056,Hope van Dyne,Wasp,A058,M20,Lead
+C057,Hank Pym,,A059,M20,Supporting
+C085,Janet van Dyne,,A087,M20,Supporting
+C086,Ava Starr,Ghost,A088,M20,Supporting
+C087,Jimmy Woo,,A089,M20,Supporting
+C059,Luis,,A061,M20,Supporting
+C088,Carol Danvers,Captain Marvel,A090,M21,Lead
+C007,Nick Fury,Director of S.H.I.E.L.D.,A007,M21,Supporting
+C089,Talos,,A091,M21,Supporting
+C090,Yon-Rogg,,A092,M21,Supporting
+C091,Maria Rambeau,,A093,M21,Supporting
+C006,Phil Coulson,Agent Coulson,A006,M21,Supporting
+C049,Ronan,Ronan the Accuser,A052,M21,Cameo
+C001,Tony Stark,Iron Man,A001,M22,Lead
+C026,Steve Rogers,Captain America,A027,M22,Lead
+C009,Bruce Banner,Hulk,A034,M22,Lead
+C018,Thor,God of Thunder,A019,M22,Lead
+C014,Natasha Romanoff,Black Widow,A015,M22,Lead
+C025,Clint Barton,Hawkeye,A026,M22,Lead
+C003,James Rhodes,War Machine,A014,M22,Supporting
+C055,Scott Lang,Ant-Man,A057,M22,Supporting
+C088,Carol Danvers,Captain Marvel,A090,M22,Supporting
+C047,Nebula,,A050,M22,Supporting
+C050,Thanos,,A053,M22,Lead
+C046,Rocket,Rocket Raccoon,A049,M22,Voice
+C061,Peter Parker,Spider-Man,A063,M22,Supporting
+C063,Stephen Strange,Doctor Strange,A065,M22,Supporting
+C051,Wanda Maximoff,Scarlet Witch,A054,M22,Supporting
+C039,Sam Wilson,Falcon,A042,M22,Supporting
+C028,Bucky Barnes,Winter Soldier,A029,M22,Supporting
+C060,T'Challa,Black Panther,A062,M22,Supporting
+C081,Shuri,Black Panther,A083,M22,Supporting
+C002,Pepper Potts,,A002,M22,Supporting
+C027,Peggy Carter,,A028,M22,Supporting
+C020,Loki,God of Mischief,A021,M22,Cameo
+C007,Nick Fury,Director of S.H.I.E.L.D.,A007,M22,Cameo
+C061,Peter Parker,Spider-Man,A063,M23,Lead
+C092,Quentin Beck,Mysterio,A094,M23,Supporting
+C007,Nick Fury,Director of S.H.I.E.L.D.,A007,M23,Supporting
+C074,MJ,Michelle Jones-Watson,A076,M23,Supporting
+C073,Ned Leeds,,A075,M23,Supporting
+C005,Happy Hogan,,A005,M23,Supporting
+C072,May Parker,Aunt May,A074,M23,Supporting
+C032,Maria Hill,Agent Hill,A035,M23,Supporting
+C051,Wanda Maximoff,Scarlet Witch,A054,S01,Lead
+C053,Vision,,A008,S01,Lead
+C093,Agatha Harkness,,A095,S01,Supporting
+C094,Monica Rambeau,,A096,S01,Supporting
+C023,Darcy Lewis,,A024,S01,Supporting
+C087,Jimmy Woo,,A089,S01,Supporting
+C095,Ralph Bohner,,A097,S01,Supporting
+C039,Sam Wilson,Falcon,A042,S02,Lead
+C028,Bucky Barnes,Winter Soldier,A029,S02,Lead
+C096,John Walker,U.S. Agent,A098,S02,Supporting
+C062,Helmut Zemo,Baron Zemo,A064,S02,Supporting
+C097,Joaquin Torres,Falcon,A099,S02,Supporting
+C098,Isaiah Bradley,,A100,S02,Supporting
+C099,Valentina Allegra de Fontaine,Val,A101,S02,Cameo
+C020,Loki,God of Mischief,A021,S03,Lead
+C100,Mobius M. Mobius,Mobius,A102,S03,Lead
+C101,Sylvie,,A103,S03,Supporting
+C102,Hunter B-15,,A104,S03,Supporting
+C103,Ravonna Renslayer,,A105,S03,Supporting
+C104,Ouroboros,OB,A106,S03,Supporting
+C014,Natasha Romanoff,Black Widow,A015,M24,Lead
+C105,Yelena Belova,Black Widow,A107,M24,Lead
+C106,Alexei Shostakov,Red Guardian,A108,M24,Supporting
+C107,Melina Vostokoff,,A109,M24,Supporting
+C108,Antonia Dreykov,Taskmaster,A110,M24,Supporting
+C099,Valentina Allegra de Fontaine,Val,A101,M24,Cameo
+C109,Shang-Chi,,A111,M25,Lead
+C110,Katy,,A112,M25,Supporting
+C111,Xu Wenwu,Wenwu,A113,M25,Supporting
+C112,Xu Xialing,,A114,M25,Supporting
+C113,Ying Nan,,A115,M25,Supporting
+C066,Wong,,A068,M25,Supporting
+C035,Trevor Slattery,Mandarin,A038,M25,Supporting
+C114,Sersi,,A116,M26,Lead
+C115,Ikaris,,A117,M26,Lead
+C116,Thena,,A118,M26,Supporting
+C117,Ajak,,A119,M26,Supporting
+C118,Kingo,,A120,M26,Supporting
+C119,Phastos,,A121,M26,Supporting
+C120,Druig,,A122,M26,Supporting
+C121,Dane Whitman,,A123,M26,Supporting
+C025,Clint Barton,Hawkeye,A026,S04,Lead
+C122,Kate Bishop,Hawkeye,A124,S04,Lead
+C123,Maya Lopez,Echo,A125,S04,Supporting
+C105,Yelena Belova,Black Widow,A107,S04,Supporting
+C124,Wilson Fisk,Kingpin,A126,S04,Supporting
+C125,Eleanor Bishop,,A127,S04,Supporting
+C126,Jack Duquesne,Swordsman,A128,S04,Supporting
+C061,Peter Parker,Spider-Man,A063,M27,Lead
+C074,MJ,Michelle Jones-Watson,A076,M27,Supporting
+C063,Stephen Strange,Doctor Strange,A065,M27,Supporting
+C073,Ned Leeds,,A075,M27,Supporting
+C072,May Parker,Aunt May,A074,M27,Supporting
+C005,Happy Hogan,,A005,M27,Supporting
+C066,Wong,,A068,M27,Supporting
+C127,Norman Osborn,Green Goblin,A129,M27,Supporting
+C128,Otto Octavius,Doctor Octopus,A130,M27,Supporting
+C129,Matt Murdock,Daredevil,A131,M27,Cameo
+C130,Marc Spector / Steven Grant,Moon Knight,A132,S05,Lead
+C131,Layla El-Faouly,Scarlet Scarab,A133,S05,Supporting
+C132,Arthur Harrow,,A134,S05,Supporting
+C063,Stephen Strange,Doctor Strange,A065,M28,Lead
+C051,Wanda Maximoff,Scarlet Witch,A054,M28,Lead
+C133,America Chavez,,A135,M28,Supporting
+C066,Wong,,A068,M28,Supporting
+C065,Christine Palmer,,A067,M28,Supporting
+C064,Karl Mordo,Mordo,A066,M28,Supporting
+C134,Kamala Khan,Ms. Marvel,A136,S06,Lead
+C135,Bruno Carrelli,,A137,S06,Supporting
+C136,Nakia Bahadir,,A138,S06,Supporting
+C137,Muneeba Khan,,A139,S06,Supporting
+C138,Yusuf Khan,,A140,S06,Supporting
+C088,Carol Danvers,Captain Marvel,A090,S06,Cameo
+C018,Thor,God of Thunder,A019,M29,Lead
+C019,Jane Foster,Mighty Thor,A020,M29,Lead
+C139,Gorr,Gorr the God Butcher,A141,M29,Supporting
+C076,Valkyrie,,A078,M29,Supporting
+C042,Peter Quill,Star-Lord,A045,M29,Cameo
+C140,Jennifer Walters,She-Hulk,A142,S07,Lead
+C009,Bruce Banner,Hulk,A034,S07,Supporting
+C011,Emil Blonsky,Abomination,A011,S07,Supporting
+C066,Wong,,A068,S07,Supporting
+C129,Matt Murdock,Daredevil,A131,S07,Supporting
+C141,Titania,,A143,S07,Supporting
+C081,Shuri,Black Panther,A083,M30,Lead
+C083,Ramonda,Queen Ramonda,A085,M30,Supporting
+C142,Namor,,A144,M30,Supporting
+C080,Okoye,,A082,M30,Supporting
+C079,Nakia,,A081,M30,Supporting
+C082,M'Baku,,A084,M30,Supporting
+C143,Riri Williams,Ironheart,A145,M30,Supporting
+C144,Namora,,A146,M30,Supporting
+C084,Everett Ross,,A086,M30,Supporting
+C099,Valentina Allegra de Fontaine,Val,A101,M30,Supporting
+C055,Scott Lang,Ant-Man,A057,M31,Lead
+C056,Hope van Dyne,Wasp,A058,M31,Lead
+C145,Cassie Lang,Stature,A147,M31,Supporting
+C057,Hank Pym,,A059,M31,Supporting
+C085,Janet van Dyne,,A087,M31,Supporting
+C146,Kang,Kang the Conqueror,A148,M31,Supporting
+C042,Peter Quill,Star-Lord,A045,M32,Lead
+C043,Gamora,,A046,M32,Lead
+C044,Drax,Drax the Destroyer,A047,M32,Lead
+C047,Nebula,,A050,M32,Lead
+C069,Mantis,,A071,M32,Lead
+C046,Rocket,Rocket Raccoon,A049,M32,Voice
+C045,Groot,,A048,M32,Voice
+C147,High Evolutionary,,A149,M32,Supporting
+C148,Adam Warlock,,A150,M32,Supporting
+C007,Nick Fury,Director of S.H.I.E.L.D.,A007,S08,Lead
+C089,Talos,,A091,S08,Supporting
+C003,James Rhodes,War Machine,A014,S08,Supporting
+C149,G'iah,,A151,S08,Supporting
+C150,Sonya Falsworth,,A152,S08,Supporting
+C151,Gravik,,A153,S08,Supporting
+C032,Maria Hill,Agent Hill,A035,S08,Supporting
+C088,Carol Danvers,Captain Marvel,A090,M33,Lead
+C094,Monica Rambeau,,A096,M33,Lead
+C134,Kamala Khan,Ms. Marvel,A136,M33,Lead
+C007,Nick Fury,Director of S.H.I.E.L.D.,A007,M33,Supporting
+C152,Dar-Benn,,A154,M33,Supporting
+C153,Hank McCoy,Beast,A155,M33,Cameo
+C123,Maya Lopez,Echo,A125,S09,Lead
+C124,Wilson Fisk,Kingpin,A126,S09,Supporting
+C129,Matt Murdock,Daredevil,A131,S09,Cameo
+C154,William Lopez,,A156,S09,Supporting
+C155,Bonnie,,A157,S09,Supporting
+C156,Wade Wilson,Deadpool,A158,M34,Lead
+C157,Logan,Wolverine,A159,M34,Lead
+C158,Cassandra Nova,,A160,M34,Supporting
+C159,Mr. Paradox,,A161,M34,Supporting
+C160,Remy LeBeau,Gambit,A162,M34,Cameo
+C093,Agatha Harkness,,A095,S10,Lead
+C161,Billy Maximoff,Wiccan,A163,S10,Lead
+C162,Rio Vidal,Death,A164,S10,Supporting
+C163,Jennifer Kale,,A165,S10,Supporting
+C164,Alice Wu-Gulliver,,A166,S10,Supporting
+C165,Lilia Calderu,,A167,S10,Supporting
+C039,Sam Wilson,Falcon,A042,M35,Lead
+C012,Thaddeus Ross,General Ross,A168,M35,Supporting
+C097,Joaquin Torres,Falcon,A099,M35,Supporting
+C013,Samuel Sterns,The Leader,A013,M35,Supporting
+C098,Isaiah Bradley,,A100,M35,Supporting
+C166,Sidewinder,,A169,M35,Supporting
+C010,Betty Ross,,A010,M35,Supporting
+C129,Matt Murdock,Daredevil,A131,S11,Lead
+C124,Wilson Fisk,Kingpin,A126,S11,Lead
+C167,Karen Page,,A170,S11,Supporting
+C168,Foggy Nelson,,A171,S11,Supporting
+C169,Frank Castle,The Punisher,A172,S11,Supporting
+C170,Heather Glenn,,A173,S11,Supporting
+C105,Yelena Belova,Black Widow,A107,M36,Lead
+C028,Bucky Barnes,Winter Soldier,A029,M36,Lead
+C106,Alexei Shostakov,Red Guardian,A108,M36,Supporting
+C096,John Walker,U.S. Agent,A098,M36,Supporting
+C086,Ava Starr,Ghost,A088,M36,Supporting
+C108,Antonia Dreykov,Taskmaster,A110,M36,Supporting
+C171,Bob Reynolds,Sentry,A174,M36,Supporting
+C099,Valentina Allegra de Fontaine,Val,A101,M36,Supporting
+C143,Riri Williams,Ironheart,A145,S12,Lead
+C172,Parker Robbins,The Hood,A175,S12,Supporting
+C173,Natalie,,A176,S12,Supporting
+C174,Joe McGillicuddy,,A177,S12,Supporting
+C175,Reed Richards,Mister Fantastic,A178,M37,Lead
+C176,Sue Storm,Invisible Woman,A179,M37,Lead
+C177,Johnny Storm,Human Torch,A180,M37,Lead
+C178,Ben Grimm,The Thing,A181,M37,Lead
+C179,Galactus,,A182,M37,Supporting
+C180,Shalla-Bal,Silver Surfer,A183,M37,Supporting
+C181,Harvey Elder,Mole Man,A184,M37,Supporting
+C182,Simon Williams,Wonder Man,A185,S13,Lead
+C035,Trevor Slattery,Mandarin,A038,S13,Supporting
+C183,P. Cleary,,A186,S13,Supporting
+C184,Eric Williams,,A187,S13,Supporting
+C061,Peter Parker,Spider-Man,A063,M38,Lead
+C074,MJ,Michelle Jones-Watson,A076,M38,Supporting
+C073,Ned Leeds,,A075,M38,Supporting
+C169,Frank Castle,The Punisher,A172,M38,Supporting
+C105,Yelena Belova,Black Widow,A107,M38,Supporting
+C009,Bruce Banner,Hulk,A034,M38,Supporting
+C072,May Parker,Aunt May,A074,M38,Supporting
+C185,Mac Gargan,Scorpion,A188,M38,Supporting
+C053,Vision,,A008,S14,Lead
+C054,Ultron,,A056,S14,Supporting
+C186,Thomas Shepherd,Speed,A189,S14,Supporting
+C187,Paladin,,A190,S14,Supporting
+C188,Edwin Jarvis,,A191,S14,Supporting
+C189,Victor Von Doom,Doctor Doom,A001,M39,Lead
+C039,Sam Wilson,Falcon,A042,M39,Lead
+C018,Thor,God of Thunder,A019,M39,Lead
+C020,Loki,God of Mischief,A021,M39,Lead
+C175,Reed Richards,Mister Fantastic,A178,M39,Lead
+C176,Sue Storm,Invisible Woman,A179,M39,Lead
+C177,Johnny Storm,Human Torch,A180,M39,Supporting
+C178,Ben Grimm,The Thing,A181,M39,Supporting
+C105,Yelena Belova,Black Widow,A107,M39,Lead
+C028,Bucky Barnes,Winter Soldier,A029,M39,Supporting
+C096,John Walker,U.S. Agent,A098,M39,Supporting
+C106,Alexei Shostakov,Red Guardian,A108,M39,Supporting
+C086,Ava Starr,Ghost,A088,M39,Supporting
+C171,Bob Reynolds,Sentry,A174,M39,Supporting
+C081,Shuri,Black Panther,A083,M39,Supporting
+C082,M'Baku,,A084,M39,Supporting
+C142,Namor,,A144,M39,Supporting
+C144,Namora,,A146,M39,Supporting
+C109,Shang-Chi,,A111,M39,Supporting
+C055,Scott Lang,Ant-Man,A057,M39,Supporting
+C145,Cassie Lang,Stature,A147,M39,Supporting
+C097,Joaquin Torres,Falcon,A099,M39,Supporting
+C026,Steve Rogers,Captain America,A027,M39,Supporting
+C027,Peggy Carter,,A028,M39,Supporting
+C190,Charles Xavier,Professor X,A192,M39,Supporting
+C191,Erik Lehnsherr,Magneto,A193,M39,Supporting
+C192,Scott Summers,Cyclops,A194,M39,Supporting
+C153,Hank McCoy,Beast,A155,M39,Supporting
+C193,Kurt Wagner,Nightcrawler,A195,M39,Supporting
+C194,Raven Darkholme,Mystique,A196,M39,Supporting
+C160,Remy LeBeau,Gambit,A162,M39,Supporting
