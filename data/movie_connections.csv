@@ -1,0 +1,108 @@
+source_movie_id,target_movie_id,importance,explanation
+M01,M06,Essential,"Introduces Tony Stark / Iron Man, Phil Coulson, S.H.I.E.L.D., and the Avengers Initiative."
+M04,M06,Essential,"Introduces Thor, Loki (the main villain), Erik Selvig, Hawkeye, and the Tesseract setup."
+M05,M06,Essential,"Introduces Steve Rogers / Captain America, the Tesseract's origin, and modern-day recruitment."
+M03,M06,Recommended,"Introduces Black Widow, deepens Stark's S.H.I.E.L.D. ties, and teases Mjolnir."
+M02,M06,Optional,Shows Bruce Banner's gamma origin; helpful background though Banner is recast in The Avengers.
+M01,M03,Essential,"Direct prequel introducing Tony Stark, Pepper Potts, Rhodes, and the arc reactor."
+M01,M02,Optional,Shared early MCU setting with Tony Stark's post-credits cameo.
+M03,M04,Optional,Post-credits scene discovers Mjolnir in New Mexico.
+M03,M05,Optional,Introduces older Howard Stark via archive footage before his WWII role.
+M01,M07,Essential,Establishes Tony Stark's origin and relationship with Pepper Potts and Rhodes.
+M03,M07,Recommended,Continues Tony's arc reactor and War Machine storyline.
+M06,M07,Essential,Directly drives Tony Stark's PTSD throughout Iron Man 3.
+M04,M08,Essential,"Introduces Thor, Loki, Jane Foster, Odin, and Asgard."
+M06,M08,Essential,Explains why Loki is brought back to Asgard in chains.
+M05,M09,Essential,"Introduces Steve Rogers, Bucky Barnes, Peggy Carter, and Hydra."
+M06,M09,Recommended,Shows S.H.I.E.L.D.'s modern prominence before its collapse.
+M08,M10,Optional,Mid-credits scene briefly introduces The Collector and Infinity Stone lore.
+M06,M11,Essential,Establishes the core Avengers team and Loki's scepter.
+M09,M11,Essential,Explains the fall of S.H.I.E.L.D. and the Hydra bases targeted in Ultron's opening.
+M07,M11,Recommended,Provides context for Tony Stark's fear of another invasion and armor evolution.
+M08,M11,Optional,Expands Infinity Stone lore (Aether/Reality Stone) referenced by Thor.
+M09,M13,Essential,Directly sets up Bucky Barnes' Winter Soldier arc and Sam Wilson.
+M11,M13,Essential,Sokovia's destruction triggers the Sokovia Accords splitting the Avengers.
+M12,M13,Recommended,Introduces Ant-Man before his surprise recruitment.
+M01,M13,Optional,Background for Tony Stark's evolving stance on responsibility.
+M10,M15,Essential,"Direct prequel establishing Peter Quill, Gamora, Drax, Rocket, Groot, Nebula, and Yondu."
+M13,M16,Essential,Introduces Tom Holland's Peter Parker and his mentorship under Tony Stark.
+M08,M17,Essential,Sets up Loki impersonating Odin on Asgard's throne.
+M11,M17,Essential,Explains why Bruce Banner / Hulk disappeared to Sakaar.
+M14,M17,Optional,Doctor Strange appears briefly helping Thor locate Odin.
+M13,M18,Essential,Introduces T'Challa / Black Panther and his father's assassination.
+M11,M19,Essential,"Introduces Vision, Wanda, and the Mind Stone."
+M13,M19,Essential,Explains why the Avengers are fractured at the start of the film.
+M10,M19,Essential,"Introduces the Guardians of the Galaxy, Thanos, and the Power Stone."
+M14,M19,Essential,"Introduces Doctor Strange, Wong, and the Time Stone."
+M17,M19,Essential,Ends right where Infinity War opens—Thanos intercepting Asgard's refugees.
+M18,M19,Recommended,"Introduces Wakanda, Shuri, Okoye, and M'Baku, where the climax takes place."
+M15,M19,Recommended,Deepens Gamora and Nebula's sister relationship central to Thanos' quest.
+M16,M19,Optional,Develops Tony Stark and Peter Parker's mentorship bond.
+M12,M20,Essential,"Direct prequel introducing Scott Lang, Hope van Dyne, and Hank Pym."
+M13,M20,Recommended,Explains why Scott Lang is under house arrest.
+M19,M22,Essential,Direct Part 1 ending with Thanos' Snap erasing half of all life.
+M20,M22,Essential,"Mid-credits scene traps Scott Lang in the Quantum Realm, enabling the time heist."
+M21,M22,Recommended,Introduces Carol Danvers / Captain Marvel before her return.
+M13,M22,Recommended,Gives emotional weight to Steve and Tony's reconciliation.
+M10,M22,Optional,Adds backstory for Nebula and Gamora's time-heist arcs.
+M16,M23,Essential,"Direct prequel introducing MJ, Ned, Happy, and Peter's high school world."
+M22,M23,Essential,Deals directly with Tony Stark's death and the post-Blip world.
+M22,S01,Essential,Explains Vision's death and Wanda's grief driving WandaVision.
+M11,S01,Recommended,Shows the start of Wanda and Vision's relationship.
+M22,S02,Essential,Steve Rogers hands the Captain America shield to Sam Wilson.
+M13,S02,Recommended,Introduces Baron Zemo and deepens Bucky's redemption arc.
+M22,S03,Essential,Shows how the 2012 Loki variant escapes with the Tesseract.
+M06,S03,Recommended,Original context for 2012 Loki before his arrest by the TVA.
+M13,M24,Recommended,Sets up why Natasha Romanoff is on the run between Civil War and Infinity War.
+M22,S04,Recommended,Explains Clint Barton's Ronin past and grief over Natasha.
+M24,S04,Recommended,Post-credits scene sends Yelena Belova after Clint Barton.
+M23,M27,Essential,Opens immediately after Mysterio exposes Peter Parker's identity.
+M14,M27,Recommended,"Introduces Doctor Strange, Wong, and mystic spell rules."
+M14,M28,Essential,"Introduces Doctor Strange, Christine Palmer, Mordo, and Wong."
+S01,M28,Essential,Explains Wanda's transformation into the Scarlet Witch and the Darkhold.
+M27,M28,Recommended,Follows Doctor Strange's recent encounter with a fractured multiverse.
+M17,M29,Essential,Follows Thor and Valkyrie after New Asgard's founding.
+M22,M29,Recommended,Shows Thor leaving Earth alongside the Guardians.
+M08,M29,Optional,Earlier context on Thor and Jane Foster's relationship.
+M02,S07,Optional,Introduces Emil Blonsky / Abomination before his legal rehabilitation arc.
+M22,S07,Optional,Shows Smart Hulk's form prior to training Jennifer Walters.
+M18,M30,Essential,"Direct prequel introducing Shuri, Ramonda, Okoye, Nakia, and M'Baku."
+M20,M31,Essential,Introduces Janet van Dyne's history inside the Quantum Realm.
+M22,M31,Recommended,Shows older Cassie Lang and Scott's post-Endgame celebrity life.
+S03,M31,Optional,Introduces a Kang variant (He Who Remains) and multiverse context.
+M15,M32,Essential,Completes the core Guardians family dynamic before Vol. 3.
+M22,M32,Essential,Explains why Gamora is an alternate version with no memories of Peter.
+M21,S08,Essential,Introduces Nick Fury's promise to Talos and the Skrull refugees.
+M23,S08,Optional,Post-credits scene reveals Fury has been off-world on S.A.B.E.R.
+M21,M33,Essential,Origin of Carol Danvers / Captain Marvel and her history with Maria Rambeau.
+S01,M33,Essential,Explains how Monica Rambeau gained her light-based powers.
+S06,M33,Essential,Introduces Kamala Khan / Ms. Marvel and her cosmic bangle.
+S04,S09,Essential,Introduces Maya Lopez / Echo and her confrontation with Wilson Fisk.
+S03,M34,Recommended,"Introduces the TVA, pruning, and multiverse timelines."
+S01,S10,Essential,Direct continuation of Agatha Harkness trapped in Westview after WandaVision.
+S02,M35,Essential,Sam Wilson accepts the Captain America mantle and introduces Joaquin Torres & Isaiah Bradley.
+M02,M35,Recommended,"Introduces Thaddeus Ross, Betty Ross, and Samuel Sterns (The Leader)."
+S09,S11,Optional,Teases Wilson Fisk's shift toward running for mayor of New York.
+S04,S11,Optional,Recent MCU appearances of Wilson Fisk.
+M24,M36,Essential,"Introduces Yelena Belova, Red Guardian, Taskmaster, and Valentina."
+S02,M36,Essential,Introduces John Walker / U.S. Agent and Bucky's recent path.
+M20,M36,Recommended,Introduces Ava Starr / Ghost.
+S04,M36,Optional,Follows Yelena's confrontation after Natasha's death.
+M30,S12,Essential,Introduces Riri Williams / Ironheart building her first armored suit.
+M07,S13,Optional,Introduces Trevor Slattery before his Hollywood comeback.
+M25,S13,Optional,Shows Trevor Slattery returning to the modern MCU.
+M27,M38,Essential,Sets up Peter Parker's fresh start with his secret identity restored.
+M36,M38,Optional,Follows Yelena Belova's ongoing role before crossing paths with Spider-Man.
+S11,M38,Optional,Recent MCU portrayal of Frank Castle / The Punisher.
+S01,S14,Essential,Rebuilds White Vision and leaves him searching for his identity.
+M11,S14,Essential,Origin of both Vision and Ultron.
+M37,M39,Essential,"Introduces the Fantastic Four (Reed, Sue, Johnny, Ben) before the multiverse collision."
+M36,M39,Essential,Forms the New Avengers / Thunderbolts* squad appearing in Doomsday.
+M35,M39,Essential,Establishes Sam Wilson as Captain America and Joaquin Torres as Falcon.
+S03,M39,Essential,Positions Loki across the multiverse timelines heading into Doomsday.
+M30,M39,Essential,Establishes Shuri as Black Panther alongside Namor and Talokan.
+M22,M39,Essential,"Major legacy context for Tony Stark, Steve Rogers, Peggy Carter, and multiversal stakes."
+M25,M39,Recommended,Introduces Shang-Chi before joining the crossover ensemble.
+M31,M39,Recommended,Introduces Cassie Lang / Stature and recent Ant-Man context.
+M34,M39,Recommended,Brings multiversal X-Men lore and Gambit into the MCU.
+M33,M39,Optional,Mid-credits scene teases Beast and the X-Men universe.
