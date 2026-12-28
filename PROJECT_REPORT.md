@@ -13,7 +13,7 @@
 | File | Rows | Key Details |
 |---|---|---|
 | `data/movies.csv` | 53 | 39 theatrical movies + 14 live-action Disney+ series (Phases 1–6, through Dec 2026) |
-| `data/actors.csv` | 452 | 196 unique actors mapped to titles by `movie_id` |
+| `data/actors.csv` | 452 | 198 unique actors mapped to titles by `movie_id` |
 | `data/characters.csv` | 452 | 194 unique characters kept separate from actors |
 | `data/movie_connections.csv` | 107 | Manually curated `Essential`, `Recommended`, and `Optional` storyline links |
 
