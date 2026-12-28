@@ -1,0 +1,451 @@
+actor_id,actor_name,movie_id,billing_type
+A001,Robert Downey Jr.,M01,Lead
+A002,Gwyneth Paltrow,M01,Supporting
+A003,Terrence Howard,M01,Supporting
+A004,Jeff Bridges,M01,Supporting
+A005,Jon Favreau,M01,Supporting
+A006,Clark Gregg,M01,Supporting
+A007,Samuel L. Jackson,M01,Cameo
+A008,Paul Bettany,M01,Voice
+A009,Edward Norton,M02,Lead
+A010,Liv Tyler,M02,Supporting
+A011,Tim Roth,M02,Supporting
+A012,William Hurt,M02,Supporting
+A013,Tim Blake Nelson,M02,Supporting
+A001,Robert Downey Jr.,M02,Cameo
+A001,Robert Downey Jr.,M03,Lead
+A002,Gwyneth Paltrow,M03,Supporting
+A014,Don Cheadle,M03,Supporting
+A015,Scarlett Johansson,M03,Supporting
+A016,Mickey Rourke,M03,Supporting
+A017,Sam Rockwell,M03,Supporting
+A005,Jon Favreau,M03,Supporting
+A006,Clark Gregg,M03,Supporting
+A007,Samuel L. Jackson,M03,Supporting
+A018,John Slattery,M03,Supporting
+A008,Paul Bettany,M03,Voice
+A019,Chris Hemsworth,M04,Lead
+A020,Natalie Portman,M04,Supporting
+A021,Tom Hiddleston,M04,Supporting
+A022,Anthony Hopkins,M04,Supporting
+A023,Stellan Skarsgard,M04,Supporting
+A024,Kat Dennings,M04,Supporting
+A025,Idris Elba,M04,Supporting
+A006,Clark Gregg,M04,Supporting
+A026,Jeremy Renner,M04,Cameo
+A007,Samuel L. Jackson,M04,Cameo
+A027,Chris Evans,M05,Lead
+A028,Hayley Atwell,M05,Supporting
+A029,Sebastian Stan,M05,Supporting
+A030,Tommy Lee Jones,M05,Supporting
+A031,Hugo Weaving,M05,Supporting
+A032,Dominic Cooper,M05,Supporting
+A033,Toby Jones,M05,Supporting
+A007,Samuel L. Jackson,M05,Cameo
+A001,Robert Downey Jr.,M06,Lead
+A027,Chris Evans,M06,Lead
+A034,Mark Ruffalo,M06,Lead
+A019,Chris Hemsworth,M06,Lead
+A015,Scarlett Johansson,M06,Lead
+A026,Jeremy Renner,M06,Lead
+A021,Tom Hiddleston,M06,Supporting
+A007,Samuel L. Jackson,M06,Supporting
+A006,Clark Gregg,M06,Supporting
+A035,Cobie Smulders,M06,Supporting
+A023,Stellan Skarsgard,M06,Supporting
+A002,Gwyneth Paltrow,M06,Supporting
+A008,Paul Bettany,M06,Voice
+A001,Robert Downey Jr.,M07,Lead
+A002,Gwyneth Paltrow,M07,Supporting
+A014,Don Cheadle,M07,Supporting
+A036,Guy Pearce,M07,Supporting
+A037,Rebecca Hall,M07,Supporting
+A038,Ben Kingsley,M07,Supporting
+A005,Jon Favreau,M07,Supporting
+A008,Paul Bettany,M07,Voice
+A019,Chris Hemsworth,M08,Lead
+A020,Natalie Portman,M08,Supporting
+A021,Tom Hiddleston,M08,Supporting
+A022,Anthony Hopkins,M08,Supporting
+A039,Christopher Eccleston,M08,Supporting
+A023,Stellan Skarsgard,M08,Supporting
+A025,Idris Elba,M08,Supporting
+A024,Kat Dennings,M08,Supporting
+A040,Rene Russo,M08,Supporting
+A041,Benicio del Toro,M08,Cameo
+A027,Chris Evans,M09,Lead
+A015,Scarlett Johansson,M09,Lead
+A029,Sebastian Stan,M09,Supporting
+A042,Anthony Mackie,M09,Supporting
+A007,Samuel L. Jackson,M09,Supporting
+A035,Cobie Smulders,M09,Supporting
+A043,Robert Redford,M09,Supporting
+A044,Frank Grillo,M09,Supporting
+A045,Chris Pratt,M10,Lead
+A046,Zoe Saldana,M10,Lead
+A047,Dave Bautista,M10,Lead
+A048,Vin Diesel,M10,Voice
+A049,Bradley Cooper,M10,Voice
+A050,Karen Gillan,M10,Supporting
+A051,Michael Rooker,M10,Supporting
+A052,Lee Pace,M10,Supporting
+A041,Benicio del Toro,M10,Supporting
+A053,Josh Brolin,M10,Cameo
+A001,Robert Downey Jr.,M11,Lead
+A027,Chris Evans,M11,Lead
+A019,Chris Hemsworth,M11,Lead
+A034,Mark Ruffalo,M11,Lead
+A015,Scarlett Johansson,M11,Lead
+A026,Jeremy Renner,M11,Lead
+A054,Elizabeth Olsen,M11,Supporting
+A055,Aaron Taylor-Johnson,M11,Supporting
+A008,Paul Bettany,M11,Supporting
+A056,James Spader,M11,Voice
+A007,Samuel L. Jackson,M11,Supporting
+A014,Don Cheadle,M11,Supporting
+A042,Anthony Mackie,M11,Supporting
+A057,Paul Rudd,M12,Lead
+A058,Evangeline Lilly,M12,Supporting
+A059,Michael Douglas,M12,Supporting
+A060,Corey Stoll,M12,Supporting
+A061,Michael Pena,M12,Supporting
+A042,Anthony Mackie,M12,Cameo
+A027,Chris Evans,M13,Lead
+A001,Robert Downey Jr.,M13,Lead
+A015,Scarlett Johansson,M13,Supporting
+A029,Sebastian Stan,M13,Supporting
+A042,Anthony Mackie,M13,Supporting
+A014,Don Cheadle,M13,Supporting
+A026,Jeremy Renner,M13,Supporting
+A062,Chadwick Boseman,M13,Supporting
+A008,Paul Bettany,M13,Supporting
+A054,Elizabeth Olsen,M13,Supporting
+A057,Paul Rudd,M13,Supporting
+A063,Tom Holland,M13,Supporting
+A064,Daniel Bruhl,M13,Supporting
+A065,Benedict Cumberbatch,M14,Lead
+A066,Chiwetel Ejiofor,M14,Supporting
+A067,Rachel McAdams,M14,Supporting
+A068,Benedict Wong,M14,Supporting
+A069,Mads Mikkelsen,M14,Supporting
+A070,Tilda Swinton,M14,Supporting
+A045,Chris Pratt,M15,Lead
+A046,Zoe Saldana,M15,Lead
+A047,Dave Bautista,M15,Lead
+A048,Vin Diesel,M15,Voice
+A049,Bradley Cooper,M15,Voice
+A051,Michael Rooker,M15,Supporting
+A050,Karen Gillan,M15,Supporting
+A071,Pom Klementieff,M15,Supporting
+A072,Kurt Russell,M15,Supporting
+A063,Tom Holland,M16,Lead
+A073,Michael Keaton,M16,Supporting
+A001,Robert Downey Jr.,M16,Supporting
+A074,Marisa Tomei,M16,Supporting
+A005,Jon Favreau,M16,Supporting
+A075,Jacob Batalon,M16,Supporting
+A076,Zendaya,M16,Supporting
+A019,Chris Hemsworth,M17,Lead
+A021,Tom Hiddleston,M17,Supporting
+A077,Cate Blanchett,M17,Supporting
+A034,Mark Ruffalo,M17,Supporting
+A078,Tessa Thompson,M17,Supporting
+A025,Idris Elba,M17,Supporting
+A079,Jeff Goldblum,M17,Supporting
+A065,Benedict Cumberbatch,M17,Cameo
+A062,Chadwick Boseman,M18,Lead
+A080,Michael B. Jordan,M18,Supporting
+A081,Lupita Nyong'o,M18,Supporting
+A082,Danai Gurira,M18,Supporting
+A083,Letitia Wright,M18,Supporting
+A084,Winston Duke,M18,Supporting
+A085,Angela Bassett,M18,Supporting
+A086,Martin Freeman,M18,Supporting
+A001,Robert Downey Jr.,M19,Lead
+A019,Chris Hemsworth,M19,Lead
+A034,Mark Ruffalo,M19,Lead
+A027,Chris Evans,M19,Lead
+A015,Scarlett Johansson,M19,Lead
+A065,Benedict Cumberbatch,M19,Lead
+A063,Tom Holland,M19,Supporting
+A062,Chadwick Boseman,M19,Supporting
+A053,Josh Brolin,M19,Lead
+A045,Chris Pratt,M19,Supporting
+A046,Zoe Saldana,M19,Supporting
+A054,Elizabeth Olsen,M19,Supporting
+A008,Paul Bettany,M19,Supporting
+A021,Tom Hiddleston,M19,Supporting
+A014,Don Cheadle,M19,Supporting
+A042,Anthony Mackie,M19,Supporting
+A029,Sebastian Stan,M19,Supporting
+A083,Letitia Wright,M19,Supporting
+A068,Benedict Wong,M19,Supporting
+A047,Dave Bautista,M19,Supporting
+A050,Karen Gillan,M19,Supporting
+A071,Pom Klementieff,M19,Supporting
+A049,Bradley Cooper,M19,Voice
+A048,Vin Diesel,M19,Voice
+A007,Samuel L. Jackson,M19,Cameo
+A057,Paul Rudd,M20,Lead
+A058,Evangeline Lilly,M20,Lead
+A059,Michael Douglas,M20,Supporting
+A087,Michelle Pfeiffer,M20,Supporting
+A088,Hannah John-Kamen,M20,Supporting
+A089,Randall Park,M20,Supporting
+A061,Michael Pena,M20,Supporting
+A090,Brie Larson,M21,Lead
+A007,Samuel L. Jackson,M21,Supporting
+A091,Ben Mendelsohn,M21,Supporting
+A092,Jude Law,M21,Supporting
+A093,Lashana Lynch,M21,Supporting
+A006,Clark Gregg,M21,Supporting
+A052,Lee Pace,M21,Cameo
+A001,Robert Downey Jr.,M22,Lead
+A027,Chris Evans,M22,Lead
+A034,Mark Ruffalo,M22,Lead
+A019,Chris Hemsworth,M22,Lead
+A015,Scarlett Johansson,M22,Lead
+A026,Jeremy Renner,M22,Lead
+A014,Don Cheadle,M22,Supporting
+A057,Paul Rudd,M22,Supporting
+A090,Brie Larson,M22,Supporting
+A050,Karen Gillan,M22,Supporting
+A053,Josh Brolin,M22,Lead
+A049,Bradley Cooper,M22,Voice
+A063,Tom Holland,M22,Supporting
+A065,Benedict Cumberbatch,M22,Supporting
+A054,Elizabeth Olsen,M22,Supporting
+A042,Anthony Mackie,M22,Supporting
+A029,Sebastian Stan,M22,Supporting
+A062,Chadwick Boseman,M22,Supporting
+A083,Letitia Wright,M22,Supporting
+A002,Gwyneth Paltrow,M22,Supporting
+A028,Hayley Atwell,M22,Supporting
+A021,Tom Hiddleston,M22,Cameo
+A007,Samuel L. Jackson,M22,Cameo
+A063,Tom Holland,M23,Lead
+A094,Jake Gyllenhaal,M23,Supporting
+A007,Samuel L. Jackson,M23,Supporting
+A076,Zendaya,M23,Supporting
+A075,Jacob Batalon,M23,Supporting
+A005,Jon Favreau,M23,Supporting
+A074,Marisa Tomei,M23,Supporting
+A035,Cobie Smulders,M23,Supporting
+A054,Elizabeth Olsen,S01,Lead
+A008,Paul Bettany,S01,Lead
+A095,Kathryn Hahn,S01,Supporting
+A096,Teyonah Parris,S01,Supporting
+A024,Kat Dennings,S01,Supporting
+A089,Randall Park,S01,Supporting
+A097,Evan Peters,S01,Supporting
+A042,Anthony Mackie,S02,Lead
+A029,Sebastian Stan,S02,Lead
+A098,Wyatt Russell,S02,Supporting
+A064,Daniel Bruhl,S02,Supporting
+A099,Danny Ramirez,S02,Supporting
+A100,Carl Lumbly,S02,Supporting
+A101,Julia Louis-Dreyfus,S02,Cameo
+A021,Tom Hiddleston,S03,Lead
+A102,Owen Wilson,S03,Lead
+A103,Sophia Di Martino,S03,Supporting
+A104,Wunmi Mosaku,S03,Supporting
+A105,Gugu Mbatha-Raw,S03,Supporting
+A106,Ke Huy Quan,S03,Supporting
+A015,Scarlett Johansson,M24,Lead
+A107,Florence Pugh,M24,Lead
+A108,David Harbour,M24,Supporting
+A109,Rachel Weisz,M24,Supporting
+A110,Olga Kurylenko,M24,Supporting
+A101,Julia Louis-Dreyfus,M24,Cameo
+A111,Simu Liu,M25,Lead
+A112,Awkwafina,M25,Supporting
+A113,Tony Leung,M25,Supporting
+A114,Meng'er Zhang,M25,Supporting
+A115,Michelle Yeoh,M25,Supporting
+A068,Benedict Wong,M25,Supporting
+A038,Ben Kingsley,M25,Supporting
+A116,Gemma Chan,M26,Lead
+A117,Richard Madden,M26,Lead
+A118,Angelina Jolie,M26,Supporting
+A119,Salma Hayek,M26,Supporting
+A120,Kumail Nanjiani,M26,Supporting
+A121,Brian Tyree Henry,M26,Supporting
+A122,Barry Keoghan,M26,Supporting
+A123,Kit Harington,M26,Supporting
+A026,Jeremy Renner,S04,Lead
+A124,Hailee Steinfeld,S04,Lead
+A125,Alaqua Cox,S04,Supporting
+A107,Florence Pugh,S04,Supporting
+A126,Vincent D'Onofrio,S04,Supporting
+A127,Vera Farmiga,S04,Supporting
+A128,Tony Dalton,S04,Supporting
+A063,Tom Holland,M27,Lead
+A076,Zendaya,M27,Supporting
+A065,Benedict Cumberbatch,M27,Supporting
+A075,Jacob Batalon,M27,Supporting
+A074,Marisa Tomei,M27,Supporting
+A005,Jon Favreau,M27,Supporting
+A068,Benedict Wong,M27,Supporting
+A129,Willem Dafoe,M27,Supporting
+A130,Alfred Molina,M27,Supporting
+A131,Charlie Cox,M27,Cameo
+A132,Oscar Isaac,S05,Lead
+A133,May Calamawy,S05,Supporting
+A134,Ethan Hawke,S05,Supporting
+A065,Benedict Cumberbatch,M28,Lead
+A054,Elizabeth Olsen,M28,Lead
+A135,Xochitl Gomez,M28,Supporting
+A068,Benedict Wong,M28,Supporting
+A067,Rachel McAdams,M28,Supporting
+A066,Chiwetel Ejiofor,M28,Supporting
+A136,Iman Vellani,S06,Lead
+A137,Matt Lintz,S06,Supporting
+A138,Yasmeen Fletcher,S06,Supporting
+A139,Zenobia Shroff,S06,Supporting
+A140,Mohan Kapur,S06,Supporting
+A090,Brie Larson,S06,Cameo
+A019,Chris Hemsworth,M29,Lead
+A020,Natalie Portman,M29,Lead
+A141,Christian Bale,M29,Supporting
+A078,Tessa Thompson,M29,Supporting
+A045,Chris Pratt,M29,Cameo
+A142,Tatiana Maslany,S07,Lead
+A034,Mark Ruffalo,S07,Supporting
+A011,Tim Roth,S07,Supporting
+A068,Benedict Wong,S07,Supporting
+A131,Charlie Cox,S07,Supporting
+A143,Jameela Jamil,S07,Supporting
+A083,Letitia Wright,M30,Lead
+A085,Angela Bassett,M30,Supporting
+A144,Tenoch Huerta Mejia,M30,Supporting
+A082,Danai Gurira,M30,Supporting
+A081,Lupita Nyong'o,M30,Supporting
+A084,Winston Duke,M30,Supporting
+A145,Dominique Thorne,M30,Supporting
+A146,Mabel Cadena,M30,Supporting
+A086,Martin Freeman,M30,Supporting
+A101,Julia Louis-Dreyfus,M30,Supporting
+A057,Paul Rudd,M31,Lead
+A058,Evangeline Lilly,M31,Lead
+A147,Kathryn Newton,M31,Supporting
+A059,Michael Douglas,M31,Supporting
+A087,Michelle Pfeiffer,M31,Supporting
+A148,Jonathan Majors,M31,Supporting
+A045,Chris Pratt,M32,Lead
+A046,Zoe Saldana,M32,Lead
+A047,Dave Bautista,M32,Lead
+A050,Karen Gillan,M32,Lead
+A071,Pom Klementieff,M32,Lead
+A049,Bradley Cooper,M32,Voice
+A048,Vin Diesel,M32,Voice
+A149,Chukwudi Iwuji,M32,Supporting
+A150,Will Poulter,M32,Supporting
+A007,Samuel L. Jackson,S08,Lead
+A091,Ben Mendelsohn,S08,Supporting
+A014,Don Cheadle,S08,Supporting
+A151,Emilia Clarke,S08,Supporting
+A152,Olivia Colman,S08,Supporting
+A153,Kingsley Ben-Adir,S08,Supporting
+A035,Cobie Smulders,S08,Supporting
+A090,Brie Larson,M33,Lead
+A096,Teyonah Parris,M33,Lead
+A136,Iman Vellani,M33,Lead
+A007,Samuel L. Jackson,M33,Supporting
+A154,Zawe Ashton,M33,Supporting
+A155,Kelsey Grammer,M33,Cameo
+A125,Alaqua Cox,S09,Lead
+A126,Vincent D'Onofrio,S09,Supporting
+A131,Charlie Cox,S09,Cameo
+A156,Zahn McClarnon,S09,Supporting
+A157,Devery Jacobs,S09,Supporting
+A158,Ryan Reynolds,M34,Lead
+A159,Hugh Jackman,M34,Lead
+A160,Emma Corrin,M34,Supporting
+A161,Matthew Macfadyen,M34,Supporting
+A162,Channing Tatum,M34,Cameo
+A095,Kathryn Hahn,S10,Lead
+A163,Joe Locke,S10,Lead
+A164,Aubrey Plaza,S10,Supporting
+A165,Sasheer Zamata,S10,Supporting
+A166,Ali Ahn,S10,Supporting
+A167,Patti LuPone,S10,Supporting
+A042,Anthony Mackie,M35,Lead
+A168,Harrison Ford,M35,Supporting
+A099,Danny Ramirez,M35,Supporting
+A013,Tim Blake Nelson,M35,Supporting
+A100,Carl Lumbly,M35,Supporting
+A169,Giancarlo Esposito,M35,Supporting
+A010,Liv Tyler,M35,Supporting
+A131,Charlie Cox,S11,Lead
+A126,Vincent D'Onofrio,S11,Lead
+A170,Deborah Ann Woll,S11,Supporting
+A171,Elden Henson,S11,Supporting
+A172,Jon Bernthal,S11,Supporting
+A173,Margarita Levieva,S11,Supporting
+A107,Florence Pugh,M36,Lead
+A029,Sebastian Stan,M36,Lead
+A108,David Harbour,M36,Supporting
+A098,Wyatt Russell,M36,Supporting
+A088,Hannah John-Kamen,M36,Supporting
+A110,Olga Kurylenko,M36,Supporting
+A174,Lewis Pullman,M36,Supporting
+A101,Julia Louis-Dreyfus,M36,Supporting
+A145,Dominique Thorne,S12,Lead
+A175,Anthony Ramos,S12,Supporting
+A176,Lyric Ross,S12,Supporting
+A177,Alden Ehrenreich,S12,Supporting
+A178,Pedro Pascal,M37,Lead
+A179,Vanessa Kirby,M37,Lead
+A180,Joseph Quinn,M37,Lead
+A181,Ebon Moss-Bachrach,M37,Lead
+A182,Ralph Ineson,M37,Supporting
+A183,Julia Garner,M37,Supporting
+A184,Paul Walter Hauser,M37,Supporting
+A185,Yahya Abdul-Mateen II,S13,Lead
+A038,Ben Kingsley,S13,Supporting
+A186,Arian Moayed,S13,Supporting
+A187,Demetrius Grosse,S13,Supporting
+A063,Tom Holland,M38,Lead
+A076,Zendaya,M38,Supporting
+A075,Jacob Batalon,M38,Supporting
+A172,Jon Bernthal,M38,Supporting
+A107,Florence Pugh,M38,Supporting
+A034,Mark Ruffalo,M38,Supporting
+A074,Marisa Tomei,M38,Supporting
+A188,Michael Mando,M38,Supporting
+A008,Paul Bettany,S14,Lead
+A056,James Spader,S14,Supporting
+A189,Ruaridh Mollica,S14,Supporting
+A190,Todd Stashwick,S14,Supporting
+A191,James D'Arcy,S14,Supporting
+A001,Robert Downey Jr.,M39,Lead
+A042,Anthony Mackie,M39,Lead
+A019,Chris Hemsworth,M39,Lead
+A021,Tom Hiddleston,M39,Lead
+A178,Pedro Pascal,M39,Lead
+A179,Vanessa Kirby,M39,Lead
+A180,Joseph Quinn,M39,Supporting
+A181,Ebon Moss-Bachrach,M39,Supporting
+A107,Florence Pugh,M39,Lead
+A029,Sebastian Stan,M39,Supporting
+A098,Wyatt Russell,M39,Supporting
+A108,David Harbour,M39,Supporting
+A088,Hannah John-Kamen,M39,Supporting
+A174,Lewis Pullman,M39,Supporting
+A083,Letitia Wright,M39,Supporting
+A084,Winston Duke,M39,Supporting
+A144,Tenoch Huerta Mejia,M39,Supporting
+A146,Mabel Cadena,M39,Supporting
+A111,Simu Liu,M39,Supporting
+A057,Paul Rudd,M39,Supporting
+A147,Kathryn Newton,M39,Supporting
+A099,Danny Ramirez,M39,Supporting
+A027,Chris Evans,M39,Supporting
+A028,Hayley Atwell,M39,Supporting
+A192,Patrick Stewart,M39,Supporting
+A193,Ian McKellen,M39,Supporting
+A194,James Marsden,M39,Supporting
+A155,Kelsey Grammer,M39,Supporting
+A195,Alan Cumming,M39,Supporting
+A196,Rebecca Romijn,M39,Supporting
+A162,Channing Tatum,M39,Supporting
