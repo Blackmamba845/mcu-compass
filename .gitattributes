@@ -1,0 +1,2 @@
+# Exclude notebook JSON wrapper from the Languages bar while keeping full notebook rendering
+*.ipynb linguist-detectable=false
